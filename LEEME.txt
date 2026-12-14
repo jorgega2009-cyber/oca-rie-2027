@@ -1,0 +1,25 @@
+LA OCA DEL RIE 2027 — MULTIJUGADOR
+Colegio San Viator de Ovalle · Material formativo
+
+CONTENIDO
+Aplicación web con servidor Node.js, sin dependencias externas. Incluye el banco original de 42 preguntas, 36 casillas, salas separadas, 2 a 7 jugadores y anfitrión opcional que solo modera. Modos simultáneo y clásico. Cada navegador conserva su acceso mientras permanezca abierta la sesión de la pestaña. Los estados se consultan cada 1,5 segundos.
+
+PUBLICACIÓN EN INTERNET (una sola vez, por el responsable)
+1. Extraer este ZIP. Crear un repositorio en https://github.com/new (puede ser privado).
+2. Subir los archivos y la carpeta public a la raíz del repositorio, no dentro de una carpeta adicional. No compartir datos personales ni información de estudiantes.
+3. Entrar a https://dashboard.render.com/ y crear una cuenta de administrador. New > Web Service. Conectar GitHub y seleccionar el repositorio.
+4. Configurar Runtime: Node; Build Command: npm install; Start Command: npm start; instancia Free si está disponible. Dejar Root Directory vacío. Crear el servicio.
+5. Abrir la URL pública onrender.com que Render entrega. Probar en dos dispositivos antes de la jornada. Copiar esa URL a Canva con Ctrl+K sobre el botón de inicio.
+No publicar como sitio estático de Netlify Drop: esta versión necesita un servidor activo.
+Los profesores NO necesitan cuenta en Render ni GitHub. Solo un alias y el código de sala o el enlace de invitación.
+
+PRUEBA EN COMPUTADOR PROPIO / RED LOCAL
+Con Node.js 20 o posterior instalado, abrir una terminal en esta carpeta y ejecutar npm start. Abrir http://localhost:3000 en el navegador. Para que otros dispositivos de la misma red puedan ingresar, usar la dirección IP local del computador (http://IP-LOCAL:3000) si el cortafuegos y la red lo permiten. Mantener el servidor abierto. No abrir el puerto a Internet directamente. npm test ejecuta pruebas automáticas de las salas y reglas.
+
+CÓMO JUGAR
+Crear sala, elegir modo simultáneo o clásico y elegir si el anfitrión juega o solo proyecta. Compartir el enlace o código. Iniciar con al menos dos jugadores. Todos juegan en paralelo en modo simultáneo o uno por turno en modo clásico. Respuesta correcta: avanzar; error: conservar posición; oca correcta: saltar a la siguiente oca. Gana el primero que responde correctamente en la meta. Anfitrión puede pausar, reanudar o cerrar. Descargar resultados al terminar.
+
+LÍMITES
+El servicio gratuito puede suspenderse después de 15 minutos de inactividad y tardar en arrancar. Las salas y resultados se almacenan temporalmente en memoria del servidor; se pierden al reiniciar o desplegar, o tras seis horas de inactividad de la sala. Descargar los informes al finalizar. No incluye base de datos permanente, cuentas docentes ni QR automático; sí incluye código y enlace directo. La publicación pública no se ha efectuado desde ChatGPT. Revisar permisos institucionales y referencias del RIE antes de publicar; no incluir casos reales identificables. Este prototipo no es un registro oficial.
+
+Documentación: https://render.com/docs/your-first-deploy y https://render.com/docs/free

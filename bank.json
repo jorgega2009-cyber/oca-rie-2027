@@ -1,0 +1,398 @@
+{
+  "themes": [
+    [
+      "Convivencia",
+      "🤝",
+      "#087e83",
+      "Ley 21.809 · Cap. IX · Anexo 6"
+    ],
+    [
+      "Seguridad",
+      "🛡️",
+      "#a35d24",
+      "Ley 21.827 · apartado 7.10"
+    ],
+    [
+      "Dispositivos",
+      "📱",
+      "#3a65ac",
+      "Ley 21.801 · Anexo 13"
+    ],
+    [
+      "Datos personales",
+      "🔒",
+      "#8051a0",
+      "Ley 21.719 · confidencialidad"
+    ],
+    [
+      "Vida activa",
+      "⚽",
+      "#39783d",
+      "Ley 21.778 · juego y actividad física"
+    ],
+    [
+      "Inclusión y TEA",
+      "🧩",
+      "#b14565",
+      "Ley 21.545 · Circular 586 · PAEC"
+    ],
+    [
+      "Roles y procedimientos",
+      "📋",
+      "#58616b",
+      "RIE · apartado 9.19 y protocolos"
+    ]
+  ],
+  "bank": [
+    [
+      [
+        "Durante una clase, un estudiante se levanta y golpea a otro. ¿Qué debe hacer primero el docente?",
+        "Interrumpir la agresión de forma segura, contener y solicitar apoyo.",
+        "Registrar la falta antes de intervenir.",
+        "Citar a los apoderados antes de proteger al grupo.",
+        "Delegar todo al profesor jefe y continuar la clase.",
+        "La protección y contención inicial son prioritarias; informar de inmediato al responsable institucional."
+      ],
+      [
+        "El estudiante golpeado presenta una lesión. ¿Qué corresponde?",
+        "Resguardar, solicitar primeros auxilios y activar el protocolo de accidente escolar si procede.",
+        "Esperar que el apoderado decida si requiere atención.",
+        "Enviar a ambos estudiantes solos a Dirección.",
+        "Atender solo si existe una denuncia formal.",
+        "RIE, págs. 214–215: la atención y la comunicación no deben esperar el cierre de la indagación."
+      ],
+      [
+        "¿Qué registro es adecuado tras una agresión observada?",
+        "Describir fecha, contexto, hechos observados y acciones realizadas, sin juicios personales.",
+        "Escribir que el estudiante siempre es violento.",
+        "Registrar solo la sanción que uno considera apropiada.",
+        "Compartir la descripción en un grupo informal de profesores.",
+        "El registro institucional objetivo permite dar continuidad al procedimiento y resguardar el debido proceso."
+      ],
+      [
+        "Un golpe aislado entre pares se informa por primera vez. ¿Es automáticamente acoso escolar?",
+        "No; corresponde abordar la violencia entre pares e indagar si existen reiteración y asimetría.",
+        "Sí, toda agresión física constituye acoso escolar.",
+        "No, por tanto no requiere intervención.",
+        "Solo si ocurre fuera del aula.",
+        "El RIE distingue violencia entre pares de acoso escolar, que requiere elementos como reiteración y asimetría."
+      ],
+      [
+        "¿Cuál es una medida formativa?",
+        "Un diálogo reflexivo con compromisos de cambio y reparación pertinente.",
+        "Una suspensión decidida sin procedimiento.",
+        "Una exposición pública de la falta.",
+        "Una sanción idéntica para cualquier situación.",
+        "El propósito formativo es aprender, responsabilizarse y reparar; las sanciones requieren proporcionalidad y debido proceso."
+      ],
+      [
+        "Tras un golpe, ambos estudiantes se disculpan. ¿Se cierra automáticamente el caso?",
+        "No; se informa y se aplica el protocolo, considerando las medidas de protección y seguimiento.",
+        "Sí, si el docente acepta las disculpas.",
+        "Sí, si no hay testigos adultos.",
+        "Sí, si el curso está de acuerdo.",
+        "La reparación no sustituye la ruta institucional de violencia entre pares."
+      ]
+    ],
+    [
+      [
+        "En recreo, un estudiante informa que un compañero podría portar un objeto peligroso. ¿Qué hace el docente?",
+        "Resguardar la seguridad e informar inmediatamente al responsable autorizado.",
+        "Abrir la mochila delante del curso.",
+        "Pedir a un compañero que la revise.",
+        "Esperar hasta la próxima reunión de profesores.",
+        "El docente no está autorizado para revisar personalmente las pertenencias; corresponde informar y resguardar."
+      ],
+      [
+        "¿Quién puede realizar una revisión de pertenencias conforme al apartado 7.10 del RIE?",
+        "Dirección de Ciclo o Coordinación de Convivencia Educativa, si están autorizados y capacitados.",
+        "Cualquier docente que tenga sospechas.",
+        "El presidente del centro de estudiantes.",
+        "Cualquier apoderado que esté presente.",
+        "Se requiere personal expresamente autorizado, capacitación y cumplimiento del procedimiento institucional."
+      ],
+      [
+        "El estudiante se niega a una revisión de su mochila. ¿Qué corresponde?",
+        "No forzar la revisión; informar al apoderado mediante el procedimiento institucional.",
+        "Obligarlo a abrirla por la fuerza.",
+        "Encargar a otros estudiantes que la abran.",
+        "Revisarla mientras está en clases.",
+        "La negativa no autoriza una revisión forzada; se debe seguir la ruta de resguardo y comunicación."
+      ],
+      [
+        "¿Qué antecedente justifica evaluar una revisión excepcional?",
+        "Información objetiva, concreta y verificable, según el procedimiento.",
+        "Una impresión personal sin antecedentes.",
+        "El aspecto físico del estudiante.",
+        "Una revisión general por comodidad.",
+        "La revisión excepcional requiere fundamento y respeto de la dignidad y privacidad."
+      ],
+      [
+        "¿En qué condiciones debe efectuarse una revisión autorizada?",
+        "En espacio privado, con al menos dos adultos del establecimiento y respeto de la dignidad.",
+        "Frente al curso, para que todos observen.",
+        "En un espacio público sin testigos.",
+        "Incluyendo revisión corporal y vestimentas.",
+        "El apartado 7.10 establece condiciones de resguardo y prohíbe la revisión corporal."
+      ],
+      [
+        "Si se observa un objeto que puede implicar peligro, ¿qué criterio prima?",
+        "Proteger a las personas, evitar manipularlo si supone riesgo y solicitar apoyo inmediato.",
+        "Manipularlo para confirmar la sospecha.",
+        "Fotografiarlo para distribuir la imagen.",
+        "Pedir al curso que se acerque.",
+        "La prioridad es la seguridad y la intervención institucional por personal competente."
+      ]
+    ],
+    [
+      [
+        "Durante una evaluación, un estudiante utiliza el celular para revisar mensajes. ¿Qué hace el docente?",
+        "Solicitar respetuosamente su entrega, registrar y entregarlo a Dirección de Ciclo según el protocolo.",
+        "Permitirlo mientras no copie.",
+        "Retenerlo personalmente hasta fin de mes.",
+        "Revisar sus mensajes para determinar la falta.",
+        "El Anexo 13 regula la entrega y custodia institucional del dispositivo."
+      ],
+      [
+        "El estudiante dice que sus padres pueden llamarlo. ¿Puede el profesor autorizar una excepción por su cuenta?",
+        "No; debe verificarse o gestionarse formalmente ante Dirección de Ciclo.",
+        "Sí, basta una explicación verbal.",
+        "Sí, si el estudiante lo promete.",
+        "Sí, siempre que sea durante una prueba.",
+        "Las excepciones individuales requieren el procedimiento institucional y no una autorización improvisada."
+      ],
+      [
+        "¿Qué información debe contener el registro por incumplimiento de uso de celular?",
+        "Fecha, hora, estudiante, curso, descripción y reincidencias que consten.",
+        "Solo el modelo del celular.",
+        "El contenido privado de sus conversaciones.",
+        "La sanción que propongan los compañeros.",
+        "El registro objetivo permite aplicar la respuesta correspondiente según el protocolo."
+      ],
+      [
+        "El estudiante se niega a entregar el dispositivo. ¿Qué corresponde?",
+        "Evitar confrontaciones, registrar e informar a Dirección de Ciclo.",
+        "Quitárselo por la fuerza.",
+        "Pedir a otro estudiante que lo quite.",
+        "Autorizar el uso por el resto del día sin informar.",
+        "La negativa se tramita institucionalmente sin forzar la entrega."
+      ],
+      [
+        "Se trata de una segunda o tercera reincidencia. ¿Qué debe hacer el docente?",
+        "Registrar la reincidencia e informar para aplicar el tramo previsto en el Anexo 13.",
+        "Aplicar automáticamente la misma respuesta de la primera vez.",
+        "Inventar una sanción más severa.",
+        "Borrar el registro anterior.",
+        "La reincidencia debe tratarse de acuerdo con el procedimiento vigente, no con sanciones improvisadas."
+      ],
+      [
+        "Una actividad pedagógica requiere celulares. ¿Cómo se procede?",
+        "Gestionar previamente la autorización correspondiente con el equipo directivo.",
+        "Autorizar su uso sin consultar el protocolo.",
+        "Exigir que todos tengan un celular personal.",
+        "Permitir el uso libre durante toda la jornada.",
+        "El uso pedagógico debe ajustarse a las excepciones y autorizaciones institucionales."
+      ]
+    ],
+    [
+      [
+        "Un docente comparte una foto y antecedentes familiares de un estudiante en un WhatsApp informal. ¿Qué debe hacerse?",
+        "Evitar difundirlos, resguardar la información y comunicar por canales autorizados.",
+        "Reenviarlos a todos los docentes para prevenir problemas.",
+        "Publicarlos sin el apellido.",
+        "Pedir al grupo que borre los mensajes al final del día y seguir compartiendo.",
+        "La privacidad y confidencialidad deben resguardarse; solo se comunica lo necesario por canales autorizados."
+      ],
+      [
+        "¿Quién debería acceder a antecedentes sensibles de un estudiante?",
+        "Las personas autorizadas que los necesitan para cumplir su función.",
+        "Todos los trabajadores por pertenecer al colegio.",
+        "Todos los apoderados del curso.",
+        "Cualquier docente que los solicite por curiosidad.",
+        "El acceso se limita a la finalidad institucional y a quienes tienen una necesidad funcional legítima."
+      ],
+      [
+        "¿Cuál es la mejor forma de compartir un antecedente de seguimiento?",
+        "Utilizar el canal institucional autorizado y limitar la información a lo pertinente.",
+        "Subir una captura de pantalla al grupo general.",
+        "Guardar el expediente en una cuenta personal compartida.",
+        "Comentar el caso con otras familias.",
+        "La protección de datos exige finalidad, pertinencia, acceso limitado y resguardo."
+      ],
+      [
+        "¿Una fotografía identificable de un estudiante puede constituir un dato personal?",
+        "Sí, porque permite identificarlo directa o indirectamente.",
+        "No, las fotografías nunca son datos personales.",
+        "Solo si aparece el nombre escrito.",
+        "Solo si se publica en internet.",
+        "Las imágenes identificables requieren protección y un tratamiento conforme a la finalidad y autorización aplicables."
+      ],
+      [
+        "¿Qué hacer si un dato confidencial fue enviado por error?",
+        "Limitar su difusión, informar por el canal institucional y seguir el procedimiento de resguardo.",
+        "Reenviar a todos para explicar el error.",
+        "Ignorarlo si no hay reclamo.",
+        "Solicitar al estudiante que gestione el problema.",
+        "La respuesta debe reducir la exposición y permitir que el colegio evalúe y gestione el incidente."
+      ],
+      [
+        "En un consejo se analiza una situación familiar. ¿Qué criterio corresponde?",
+        "Compartir únicamente antecedentes necesarios con quienes intervienen en el caso.",
+        "Entregar el historial completo a todos los presentes.",
+        "Usar el caso como ejemplo identificable en redes sociales.",
+        "Comentar el caso en espacios informales.",
+        "La información debe manejarse con reserva y propósito institucional."
+      ]
+    ],
+    [
+      [
+        "¿Cómo puede contribuir un profesor de asignatura a la promoción de la actividad física?",
+        "Incorporando pausas activas y oportunidades de movimiento adecuadas a su clase.",
+        "Dejando toda responsabilidad al docente de Educación Física.",
+        "Eliminando los recreos para terminar contenidos.",
+        "Exigiendo el mismo ejercicio a todos sin ajustes.",
+        "El enfoque del taller promueve movimiento, juego activo e inclusión durante la jornada."
+      ],
+      [
+        "Un curso lleva mucho tiempo sentado. ¿Qué decisión es coherente con una vida activa?",
+        "Realizar una pausa breve de movimiento adaptada y retomar el aprendizaje.",
+        "Mantenerlo inmóvil para evitar distracciones.",
+        "Reemplazar toda la clase por ejercicio intenso.",
+        "Reservar el movimiento exclusivamente para una competencia.",
+        "Las pausas activas pueden integrarse pedagógicamente sin perder el objetivo de aprendizaje."
+      ],
+      [
+        "Una estudiante tiene movilidad reducida. ¿Cómo se organiza una actividad de movimiento?",
+        "Ofrecer alternativas accesibles que permitan participar según sus necesidades.",
+        "Excluirla para evitar adaptar la actividad.",
+        "Exigirle exactamente los mismos movimientos.",
+        "Suspender toda actividad para el curso.",
+        "Promover actividad física implica ofrecer oportunidades inclusivas y seguras."
+      ],
+      [
+        "¿Qué estrategia favorece el juego activo en recreos?",
+        "Habilitar oportunidades de juego seguras, variadas e inclusivas.",
+        "Prohibir todo movimiento sin evaluar alternativas.",
+        "Permitir solo un deporte competitivo.",
+        "Reservar el patio para quienes tienen mejor rendimiento.",
+        "El juego activo contribuye al bienestar y a la participación de la comunidad escolar."
+      ],
+      [
+        "¿Qué caracteriza una pausa activa bien planificada?",
+        "Ser breve, segura, pertinente y adaptable al grupo.",
+        "Exigir ejercicio intenso sin considerar el contexto.",
+        "Usarla como sanción por mal comportamiento.",
+        "Aplicarla solo si sobra tiempo al final del año.",
+        "La actividad física se integra como oportunidad de bienestar, no como castigo."
+      ],
+      [
+        "¿Quiénes pueden aportar a una cultura escolar activa?",
+        "El conjunto de la comunidad educativa, desde sus respectivas funciones.",
+        "Únicamente el equipo deportivo.",
+        "Solo los estudiantes que compiten.",
+        "Exclusivamente los apoderados.",
+        "El taller plantea una responsabilidad compartida para fomentar juego, movimiento y hábitos saludables."
+      ]
+    ],
+    [
+      [
+        "Un estudiante con TEA comienza a gritar y manifiesta dificultades para regularse. ¿Cuál es la primera respuesta?",
+        "Resguardar, disminuir estímulos cuando sea pertinente y aplicar sus apoyos y estrategias del PAEC.",
+        "Exigir una explicación inmediata frente a todos.",
+        "Aplicar automáticamente una sanción.",
+        "Aumentar el ruido para que preste atención.",
+        "El enfoque inicial es de seguridad, contención y apoyo individual, conforme al PAEC y protocolo DEC."
+      ],
+      [
+        "¿Cuál es el propósito del PAEC?",
+        "Orientar apoyos preventivos y respuestas individualizadas de acompañamiento emocional y conductual.",
+        "Establecer una sanción única para todos los estudiantes con TEA.",
+        "Reemplazar la enseñanza de las asignaturas.",
+        "Permitir la difusión de antecedentes clínicos al curso.",
+        "El PAEC permite anticipar necesidades, conocer estrategias y coordinar apoyos."
+      ],
+      [
+        "Hay un cambio inesperado de actividad y el estudiante comienza a angustiarse. ¿Qué ayuda?",
+        "Anticipar y explicar el cambio, usando las estrategias del PAEC.",
+        "Apresurarlo para que se adapte sin apoyo.",
+        "Reprenderlo delante del curso.",
+        "Ignorar cualquier señal de malestar.",
+        "La prevención y anticipación pueden reducir la sobrecarga y facilitar la regulación."
+      ],
+      [
+        "¿A quién se solicita apoyo ante una desregulación que supera los recursos del aula?",
+        "Al personal definido en el PAEC y el protocolo DEC, resguardando al estudiante y al grupo.",
+        "A cualquier estudiante del curso para que lo contenga.",
+        "A un apoderado elegido por el curso.",
+        "A nadie, porque solo el profesor puede intervenir.",
+        "Se deben conocer los responsables y canales previstos para acompañar oportunamente."
+      ],
+      [
+        "¿Qué acción podría agravar una desregulación?",
+        "Aumentar estímulos, confrontar o exigir explicaciones durante el momento crítico.",
+        "Mantener un tono tranquilo.",
+        "Reducir demandas cuando el plan lo indique.",
+        "Solicitar apoyo oportunamente.",
+        "La respuesta debe evitar escaladas y ajustarse a las estrategias individuales."
+      ],
+      [
+        "¿Cómo abordar una eventual falta ocurrida durante una desregulación?",
+        "Considerar el contexto, el PAEC, el protocolo y el debido proceso antes de cualquier decisión.",
+        "Sancionar automáticamente sin indagar.",
+        "Aplicar siempre la misma medida sin considerar necesidades.",
+        "Dar por cerrado el caso sin apoyo ni registro cuando corresponda.",
+        "El contexto y las necesidades individuales deben ponderarse; la respuesta no debe ser automática."
+      ]
+    ],
+    [
+      [
+        "¿Qué responsabilidades tiene el docente frente a un hecho grave observado?",
+        "Intervenir, resguardar, registrar e informar inmediatamente al responsable institucional.",
+        "Aplicar una sanción definitiva por cuenta propia.",
+        "Realizar por sí solo toda la investigación.",
+        "Esperar el siguiente consejo para informar.",
+        "El docente cumple la intervención inicial; el procedimiento institucional corresponde a las instancias competentes."
+      ],
+      [
+        "Según el RIE revisado, ¿quién mantiene transitoriamente la función de convivencia hasta el 1 de marzo de 2027?",
+        "Dirección de Ciclo.",
+        "El delegado de curso.",
+        "El profesor de asignatura que observó el hecho.",
+        "El centro de padres.",
+        "El apartado 9.19 contempla esta transición; la Coordinación de Convivencia Educativa lidera el área según la distribución definitiva."
+      ],
+      [
+        "¿Qué corresponde cuando una conducta tiene un protocolo específico, como la violencia entre pares?",
+        "Informar y activar ese protocolo a través de la instancia responsable.",
+        "Usar exclusivamente el procedimiento general.",
+        "Esperar una sanción para recién iniciar el protocolo.",
+        "Resolver por votación entre estudiantes.",
+        "El apartado 9.19 distingue el procedimiento general de los protocolos específicos."
+      ],
+      [
+        "¿Cuál es la función de Coordinación de Convivencia Educativa ante una denuncia de violencia entre pares?",
+        "Liderar el procedimiento, abrir la carpeta de indagación y coordinar protección y seguimiento.",
+        "Delegar siempre el caso completo en el docente de aula.",
+        "Aplicar la sanción sin escuchar a los involucrados.",
+        "Difundir la denuncia al conjunto de apoderados.",
+        "La coordinación debe garantizar el procedimiento, registros, medidas de protección y debido proceso."
+      ],
+      [
+        "¿Quién comunica a los apoderados la activación del protocolo de violencia entre pares?",
+        "La Coordinación de Convivencia Educativa o quien tenga delegada esa función, según la distribución vigente.",
+        "Cualquier estudiante testigo.",
+        "El profesor por un grupo informal de WhatsApp.",
+        "Nadie hasta que termine la investigación.",
+        "La comunicación institucional es inmediata según el protocolo, por correo o teléfono conforme a la gravedad."
+      ],
+      [
+        "En Educación Parvularia, ¿qué enfoque corresponde ante situaciones de convivencia?",
+        "Medidas pedagógicas y formativas, sin sanciones disciplinarias a los párvulos.",
+        "Suspensiones automáticas.",
+        "Aplicar sin ajustes las sanciones de enseñanza media.",
+        "Excluir al niño de las actividades como castigo.",
+        "El material institucional distingue las medidas pedagógicas y formativas propias de Educación Parvularia."
+      ]
+    ]
+  ]
+}
